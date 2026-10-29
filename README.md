@@ -50,11 +50,17 @@ I build web, mobile and AI-powered products end to end, from the first idea to a
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
-      <a href="https://younespuri.github.io/zaban-demo/"><img src="assets/zaban.jpg" width="50%" alt="Zaban: learn English in a game, built for Persian speakers"></a>
+    <td width="50%" valign="top">
+      <a href="https://younespuri.github.io/zaban-demo/"><img src="assets/zaban.jpg" alt="Zaban: learn English in a game, built for Persian speakers"></a>
       <p><b><a href="https://younespuri.github.io/zaban-demo/">Zaban</a></b> · <a href="https://younespuri.github.io/zaban-demo/">live demo</a><br>
       A Duolingo-style English course for Persian speakers: eight skills, spaced review, XP and weekly leagues, fully right-to-left. 102 automated tests.<br>
       <sub>React · Vite · Tailwind · Vitest</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/younespuri/mytelegramchannell"><img src="assets/telegram-scheduler.jpg" alt="Telegram Scheduler: run a Telegram channel from a text file"></a>
+      <p><b><a href="https://github.com/younespuri/mytelegramchannell">Telegram Scheduler</a></b><br>
+      Schedule hundreds of Telegram channel posts in advance. Runs on GitHub Actions — zero server, zero cost. 339 posts shipped on my own channel.<br>
+      <sub>Python · GitHub Actions · Pillow · Telegram Bot API</sub></p>
     </td>
   </tr>
 </table>
@@ -70,4 +76,4 @@ I build web, mobile and AI-powered products end to end, from the first idea to a
 
 [LinkedIn](https://www.linkedin.com/in/younespuri) · [Momentum](https://momentumapp.ir) · open to freelance projects and remote roles
 
-<sub>Most of my product work lives in private repositories.</sub>
+<sub>⭐ Starring any of the projects above helps other people find them. More open-source tools landing soon.</sub>
