@@ -63,6 +63,28 @@ I build web, mobile and AI-powered products end to end, from the first idea to a
       <sub>Python · GitHub Actions · Pillow · Telegram Bot API</sub></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/younespuri/claude-code-skill-builder"><img src="assets/skill-builder.jpg" alt="Claude Code Skill Builder: scaffold skills in seconds"></a>
+      <p><b><a href="https://github.com/younespuri/claude-code-skill-builder">Claude Code Skill Builder</a></b><br>
+      CLI that scaffolds a new Claude Code skill in seconds. Four templates (basic, review, refactor, deploy), validator, 15 tests, CI.<br>
+      <sub>Python · Click-free argparse · pytest · GitHub Actions</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/younespuri/persian-pdf-ocr"><img src="assets/persian-ocr.jpg" alt="Persian PDF OCR: OCR Persian/Arabic documents with Claude Vision"></a>
+      <p><b><a href="https://github.com/younespuri/persian-pdf-ocr">Persian PDF OCR</a></b><br>
+      OCR Persian and Arabic PDFs with Claude Vision. Clean text out, structured JSON if you want it. No Tesseract wrestling.<br>
+      <sub>Python · Claude Vision · pypdfium2 · pytest</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/younespuri/awesome-claude-code-skills"><img src="assets/awesome-ccs.jpg" alt="Awesome Claude Code Skills: curated ecosystem index"></a>
+      <p><b><a href="https://github.com/younespuri/awesome-claude-code-skills">Awesome Claude Code Skills</a></b><br>
+      A curated index of skills, plugins, scaffolders and MCP servers for the Claude Code ecosystem. CC0 licensed, link-checked weekly.<br>
+      <sub>Markdown · GitHub Actions · lychee link checker</sub></p>
+    </td>
+  </tr>
 </table>
 
 ### Toolbox
