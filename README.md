@@ -78,10 +78,16 @@ I build web, mobile and AI-powered products end to end, from the first idea to a
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://github.com/younespuri/mcp-telegram"><img src="assets/mcp-telegram.jpg" alt="MCP Telegram: let Claude Code talk to Telegram"></a>
+      <p><b><a href="https://github.com/younespuri/mcp-telegram">MCP Telegram</a></b><br>
+      MCP server that lets Claude Code (or any MCP agent) send messages, polls, pin posts on Telegram. Seven tools, stdio transport.<br>
+      <sub>Python · MCP · httpx · Telegram Bot API</sub></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/younespuri/awesome-claude-code-skills"><img src="assets/awesome-ccs.jpg" alt="Awesome Claude Code Skills: curated ecosystem index"></a>
       <p><b><a href="https://github.com/younespuri/awesome-claude-code-skills">Awesome Claude Code Skills</a></b><br>
-      A curated index of skills, plugins, scaffolders and MCP servers for the Claude Code ecosystem. CC0 licensed, link-checked weekly.<br>
+      Curated index of skills, plugins, scaffolders and MCP servers for the Claude Code ecosystem. CC0, link-checked weekly.<br>
       <sub>Markdown · GitHub Actions · lychee link checker</sub></p>
     </td>
   </tr>
