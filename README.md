@@ -2,9 +2,15 @@
   <img src="assets/profile/younes.jpg" width="100%" alt="Younes Pouryousef · Full-stack developer">
 </p>
 
-I’ve been building web and mobile apps since 2020. Right now I’m working on **[Momentum](https://momentumapp.ir/)**, a daily planner built around the Persian calendar.
+## Hi, I’m Younes Pouryousef
 
-I also teach machine learning with diagrams and Python notebooks. In lesson two, you can [watch a model fit a line to house prices](https://github.com/younespuri/visual-machine-learning-for-beginners/tree/main/lessons/02-linear-regression).
+I’m a full-stack developer. I build web and mobile apps, including [Momentum](https://momentumapp.ir/), a daily planner built around the Persian calendar. I also work on [AirTouch](https://github.com/younespuri/AirTouch), a Python project that turns a webcam into a virtual mouse.
+
+### Can a line miss every point and still be the best fit?
+
+[Try the interactive graph](https://younespuri.github.io/visual-machine-learning-for-beginners/) from the Visual Machine Learning course. Set the floor area to **100 m²**. The sample lists that home at **$1,040,000**. Did the model predict too much or too little?
+
+[Check the answer in lesson 02](https://github.com/younespuri/visual-machine-learning-for-beginners/tree/main/lessons/02-linear-regression#try-the-graph) · [Read the Python experiment on DEV](https://dev.to/younespuri/why-does-the-best-fit-line-miss-every-point-2f1g)
 
 ## Selected work
 
@@ -19,16 +25,16 @@ I also teach machine learning with diagrams and Python notebooks. In lesson two,
     <td width="50%" valign="top">
       <a href="https://github.com/younespuri/AirTouch"><img src="assets/profile/airtouch.jpg" width="100%" alt="AirTouch translates hand gestures into cursor movements"></a>
       <br><strong><a href="https://github.com/younespuri/AirTouch">AirTouch</a></strong><br>
-      Draw in the air or pinch to click. All webcam processing stays on your device.<br>
-      <sub>MediaPipe · OpenCV</sub>
+      Pinch to click, or switch to whiteboard mode and draw with your index finger.<br>
+      <sub>Python · MediaPipe · OpenCV</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/younespuri/visual-machine-learning-for-beginners"><img src="assets/profile/visual-ml.svg" width="100%" alt="Regression, classification and clustering diagrams"></a>
       <br><strong><a href="https://github.com/younespuri/visual-machine-learning-for-beginners">Visual Machine Learning</a></strong><br>
-      Explore how models learn in 10 free lessons with diagrams and runnable notebooks.<br>
-      <sub>scikit-learn · Jupyter</sub>
+      Learn machine learning with 10 free lessons, diagrams and runnable Python notebooks.<br>
+      <sub>scikit-learn · Jupyter · <a href="https://younespuri.github.io/visual-machine-learning-for-beginners/">Interactive demo</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://younespuri.github.io/zaban-demo/"><img src="assets/profile/zaban.jpg" width="100%" alt="Zaban English lessons for Persian speakers"></a>
@@ -43,9 +49,9 @@ I worked with [@todos125m](https://github.com/todos125m) on AirTouch and Visual 
 
 ## Developer tools
 
-- **[Persian PDF OCR](https://github.com/younespuri/persian-pdf-ocr)** uses Claude Vision to extract text or JSON from scanned Persian and Arabic documents.
+- **[Persian PDF OCR](https://github.com/younespuri/persian-pdf-ocr)** uses Claude Vision to extract Persian and Arabic text or invoice fields from scanned PDFs. [View the sample JSON schema](https://github.com/younespuri/persian-pdf-ocr/blob/main/examples/invoice-schema.json).
 - **[Awesome Claude Code Skills](https://github.com/younespuri/awesome-claude-code-skills)** is my collection of skills, plugins and MCP servers for Claude Code.
 
 ## Get in touch
 
-I’m open to remote roles and freelance projects. [Message me on LinkedIn](https://www.linkedin.com/in/younespuri).
+I’m open to remote full-stack roles and freelance Python projects. [Message me on LinkedIn](https://www.linkedin.com/in/younespuri).
