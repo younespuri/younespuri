@@ -47,6 +47,12 @@ I’m a full-stack developer. I build web and mobile apps, including [Momentum](
 
 I worked with [@todos125m](https://github.com/todos125m) on AirTouch and Visual Machine Learning.
 
+## 🌍 Open Source Contributions
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [Threebot](https://github.com/swk-tools/threebot) | Built a keyboard shortcuts dialog for the AI agent app, localized it in 8 languages, and added automated tests. | [Merged #531](https://github.com/swk-tools/threebot/pull/531) |
+
 ## Developer tools
 
 - **[Persian PDF OCR](https://github.com/younespuri/persian-pdf-ocr)** uses Claude Vision to extract Persian and Arabic text or invoice fields from scanned PDFs. [View the sample JSON schema](https://github.com/younespuri/persian-pdf-ocr/blob/main/examples/invoice-schema.json).
