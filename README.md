@@ -49,9 +49,12 @@ I worked with [@todos125m](https://github.com/todos125m) on AirTouch and Visual 
 
 ## 🌍 Open Source Contributions
 
-| Project | Contribution | Status |
+| Project | Contribution | Merged pull requests |
 | --- | --- | --- |
-| [Threebot](https://github.com/swk-tools/threebot) | Built a keyboard shortcuts dialog for the AI agent app, localized it in 8 languages, and added automated tests. | [Merged #531](https://github.com/swk-tools/threebot/pull/531) |
+| [Stigmer](https://github.com/stigmer/stigmer) | Improved Claude session log tests, stopped React hooks from polling after tests, and fixed an ESLint accessibility check for loading indicators. | [Session logs #3962](https://github.com/stigmer/stigmer/pull/3962) · [React #3979](https://github.com/stigmer/stigmer/pull/3979) · [ESLint #3943](https://github.com/stigmer/stigmer/pull/3943) |
+| [Threebot](https://github.com/swk-tools/threebot) | Built a keyboard shortcuts dialog for the AI agent app, localized it in 8 languages, and added automated tests. | [#531](https://github.com/swk-tools/threebot/pull/531) |
+| [ReevesAgents](https://github.com/EschatiaLabs/reevesagents) | Localized agent counts and pagination in both Run History layouts and added regression tests. | [#591](https://github.com/EschatiaLabs/reevesagents/pull/591) |
+| [VeronaLabs · CookieHold](https://github.com/veronalabs/cookiehold-services) | Updated the validation rules to accept mixed-case WordPress plugin filenames for Zoho Forms and Pin It Button. | [#75](https://github.com/veronalabs/cookiehold-services/pull/75) |
 
 ## Developer tools
 
